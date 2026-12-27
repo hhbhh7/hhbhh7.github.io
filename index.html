@@ -1,1 +1,172 @@
-<h1>我的第一个github.io网站！</h1>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hhbhh7 — Backend Engineer</title>
+<meta name="description" content="I build Go services for infrastructure management and incident response. Explore my work and a screening workflow prototype.">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;background:#f8f7ef;color:#152f29;font:17px/1.6 system-ui,sans-serif;padding:0 6%;max-width:1380px}
+header,nav,footer,.links{display:flex;align-items:center;gap:clamp(15px,3vw,40px)}
+header,footer{justify-content:space-between;padding:24px 0;font-size:15px}
+header,.hero,article{border-bottom:1px solid #bdc8bb}
+a{color:inherit;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+.logo{display:flex;align-items:center;gap:9px;font:bold 23px monospace;letter-spacing:-1px}
+.hero,article{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:62px 0}
+h1,h2{font:normal clamp(64px,8.1vw,109px)/.94 Georgia,serif;letter-spacing:-.055em;margin:22px 0}
+h1 em{color:#226551}
+small,summary,footer{font:600 13px/1.6 ui-monospace,monospace}
+small{letter-spacing:.13em;text-transform:uppercase;color:#804222}
+p{color:#425953;max-width:50ch}
+.links{margin-top:30px;font-size:15px}
+.btn{background:#173f34;color:white;padding:13px 22px;border-radius:30px}
+.btn:hover{background:#28634e}
+svg{display:block;width:100%}
+h2{font-size:clamp(40px,4.4vw,60px);line-height:1.06;margin:14px 0}
+article{align-items:start}
+article p{margin:0 0 16px}
+summary{cursor:pointer;padding:12px 0;color:#226551}
+details{margin-top:15px;border-top:1px solid #bdc8bb}
+footer{padding:30px 0 45px}
+@media(max-width:855px){
+.hero,article{grid-template-columns:1fr;gap:28px;padding:38px 0}
+.hero svg{max-width:440px;margin:auto}
+header,nav,.links{font-size:14px}
+.logo{font-size:19px}
+.btn{padding:12px 17px;white-space:nowrap}
+h1{font-size:clamp(54px,16vw,84px)}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top"><svg width="32" height="30" style="width:32px" viewBox="0 0 32 30" aria-hidden="true"><circle cx="23" cy="8" r="6" fill="#ef7844"/><path d="M0 26 12 5 24 26M17 26 24 14 32 26" fill="#185441"/></svg>hhbhh7</a>
+<nav><a href="#project">Project</a><a href="https://github.com/hhbhh7">GitHub ↗</a></nav>
+</header>
+<main>
+<section class="hero">
+<div><small>Hi, I’m hhbhh7</small>
+<h1>Backend<br><em>Engineer</em></h1>
+<p>I build Go services that bring servers and IP addresses from different providers into one place. I also build tools that help engineers investigate alerts.</p>
+<div class="links"><a class="btn" href="#project">View project ↓</a><a href="#notes">What I’m exploring</a></div>
+</div>
+<svg viewBox="0 0 540 500" aria-hidden="true">
+<defs>
+<clipPath id="frame"><path d="M8 490V264a262 252 0 0 1 524 0v226Z"/></clipPath>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bad6cc"/><stop offset=".56" stop-color="#ffe4af"/></linearGradient>
+<pattern id="waves" width="95" height="14" patternUnits="userSpaceOnUse"><path d="M0 2h46m12 6h24" stroke="#fff1bb" opacity=".6" stroke-width="2"/></pattern>
+<path id="pine" d="M0 0l-10 31 5-2-11 26 8-3-13 28 18-3v13h6V77l18 3L8 52l8 3L5 29l5 2Z"/>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0h540v500H0z"/>
+<circle cx="322" cy="172" r="90" fill="#fc7942"/>
+<path d="M97 142h114m-80-9h45m206 37h100m-74-9h40" stroke="#fff1cf" stroke-width="5" stroke-linecap="round"/>
+<path fill="#83ada0" d="M0 238l114-51 42 12 74-46 55 43 42-10 104 52 109-43v150H0"/>
+<path fill="#ffefc9" d="M178 185l52-32 55 43-46-21 7 12-22-18-9 11 1-7Z"/>
+<path fill="#448879" d="M0 193l96 27 54 24 64 4 112 48 90 12H0"/>
+<path fill="#286151" d="M540 179l-102 32-48 36-66 12-99 52h315"/>
+<path fill="#8fbeb1" d="M0 298h540v202H0z"/>
+<path fill="#ffcb83" d="M289 298h46l-29 10 42 6-59 11 65 13-94 16 80 13-145 35 53-28-39-13 86-21-41-14 41-11-25-6z"/>
+<path fill="url(#waves)" d="M0 298h540v202H0z"/>
+<path fill="#185441" d="M0 259l165 51 58 12-109 7 52 18 82 18L0 406zM540 246l-92 42-91 26 183 14z"/>
+<g fill="#185441"><use href="#pine" transform="translate(0 231) scale(0.50)"/>
+<use href="#pine" transform="translate(13 193) scale(0.97)"/>
+<use href="#pine" transform="translate(26 240) scale(0.45)"/>
+<use href="#pine" transform="translate(39 217) scale(0.75)"/>
+<use href="#pine" transform="translate(52 246) scale(0.44)"/>
+<use href="#pine" transform="translate(65 240) scale(0.53)"/>
+<use href="#pine" transform="translate(78 251) scale(0.43)"/>
+<use href="#pine" transform="translate(91 260) scale(0.36)"/>
+<use href="#pine" transform="translate(104 259) scale(0.40)"/>
+<use href="#pine" transform="translate(117 275) scale(0.24)"/>
+<use href="#pine" transform="translate(130 269) scale(0.33)"/>
+<use href="#pine" transform="translate(143 285) scale(0.18)"/>
+<use href="#pine" transform="translate(156 281) scale(0.26)"/>
+<use href="#pine" transform="translate(169 293) scale(0.14)"/>
+<use href="#pine" transform="translate(182 292) scale(0.18)"/>
+<use href="#pine" transform="translate(195 300) scale(0.12)"/>
+<use href="#pine" transform="translate(208 302) scale(0.13)"/>
+<use href="#pine" transform="translate(221 306) scale(0.10)"/>
+<use href="#pine" transform="translate(234 309) scale(0.09)"/>
+<use href="#pine" transform="translate(247 312) scale(0.09)"/>
+<use href="#pine" transform="translate(260 315) scale(0.08)"/>
+<use href="#pine" transform="translate(273 316) scale(0.08)"/>
+<use href="#pine" transform="translate(286 314) scale(0.08)"/>
+<use href="#pine" transform="translate(299 311) scale(0.09)"/>
+<use href="#pine" transform="translate(312 308) scale(0.09)"/>
+<use href="#pine" transform="translate(325 303) scale(0.12)"/>
+<use href="#pine" transform="translate(338 302) scale(0.11)"/>
+<use href="#pine" transform="translate(351 295) scale(0.17)"/>
+<use href="#pine" transform="translate(364 294) scale(0.14)"/>
+<use href="#pine" transform="translate(377 286) scale(0.21)"/>
+<use href="#pine" transform="translate(390 284) scale(0.21)"/>
+<use href="#pine" transform="translate(403 278) scale(0.24)"/>
+<use href="#pine" transform="translate(416 270) scale(0.32)"/>
+<use href="#pine" transform="translate(429 272) scale(0.27)"/>
+<use href="#pine" transform="translate(442 253) scale(0.46)"/>
+<use href="#pine" transform="translate(455 265) scale(0.29)"/>
+<use href="#pine" transform="translate(468 235) scale(0.61)"/>
+<use href="#pine" transform="translate(481 256) scale(0.34)"/>
+<use href="#pine" transform="translate(494 218) scale(0.75)"/>
+<use href="#pine" transform="translate(507 242) scale(0.44)"/>
+<use href="#pine" transform="translate(520 205) scale(0.85)"/>
+<use href="#pine" transform="translate(533 222) scale(0.62)"/>
+<use href="#pine" transform="translate(546 197) scale(0.88)"/>
+<use href="#pine" transform="translate(559 193) scale(0.90)"/></g><g fill="#102f29"><use href="#pine" transform="translate(0 221) scale(2.01)"/>
+<use href="#pine" transform="translate(13 272) scale(1.47)"/>
+<use href="#pine" transform="translate(26 284) scale(1.38)"/>
+<use href="#pine" transform="translate(39 283) scale(1.45)"/>
+<use href="#pine" transform="translate(52 335) scale(0.91)"/>
+<use href="#pine" transform="translate(65 304) scale(1.33)"/>
+<use href="#pine" transform="translate(78 370) scale(0.61)"/>
+<use href="#pine" transform="translate(91 333) scale(1.10)"/>
+<use href="#pine" transform="translate(104 393) scale(0.45)"/>
+<use href="#pine" transform="translate(117 366) scale(0.82)"/>
+<use href="#pine" transform="translate(130 409) scale(0.37)"/>
+<use href="#pine" transform="translate(143 399) scale(0.55)"/>
+<use href="#pine" transform="translate(156 423) scale(0.32)"/>
+<use href="#pine" transform="translate(169 427) scale(0.33)"/>
+<use href="#pine" transform="translate(182 438) scale(0.26)"/>
+<use href="#pine" transform="translate(195 448) scale(0.19)"/>
+<use href="#pine" transform="translate(208 453) scale(0.19)"/>
+<use href="#pine" transform="translate(221 464) scale(0.12)"/>
+<use href="#pine" transform="translate(234 469) scale(0.12)"/>
+<use href="#pine" transform="translate(247 476) scale(0.09)"/>
+<use href="#pine" transform="translate(260 481) scale(0.08)"/>
+<use href="#pine" transform="translate(273 484) scale(0.08)"/>
+<use href="#pine" transform="translate(286 479) scale(0.09)"/>
+<use href="#pine" transform="translate(299 473) scale(0.09)"/>
+<use href="#pine" transform="translate(312 466) scale(0.13)"/>
+<use href="#pine" transform="translate(325 460) scale(0.14)"/>
+<use href="#pine" transform="translate(338 451) scale(0.19)"/>
+<use href="#pine" transform="translate(351 442) scale(0.24)"/>
+<use href="#pine" transform="translate(364 437) scale(0.24)"/>
+<use href="#pine" transform="translate(377 418) scale(0.41)"/>
+<use href="#pine" transform="translate(390 423) scale(0.30)"/>
+<use href="#pine" transform="translate(403 389) scale(0.64)"/>
+<use href="#pine" transform="translate(416 407) scale(0.37)"/>
+<use href="#pine" transform="translate(429 358) scale(0.88)"/>
+<use href="#pine" transform="translate(442 386) scale(0.50)"/>
+<use href="#pine" transform="translate(455 330) scale(1.10)"/>
+<use href="#pine" transform="translate(468 355) scale(0.76)"/>
+<use href="#pine" transform="translate(481 309) scale(1.23)"/>
+<use href="#pine" transform="translate(494 310) scale(1.17)"/>
+<use href="#pine" transform="translate(507 296) scale(1.27)"/>
+<use href="#pine" transform="translate(520 253) scale(1.73)"/>
+<use href="#pine" transform="translate(533 289) scale(1.25)"/>
+<use href="#pine" transform="translate(546 188) scale(2.37)"/>
+<use href="#pine" transform="translate(559 279) scale(1.26)"/></g>
+<path fill="#102f29" d="M0 365Q135 408 236 486Q404 389 540 362V500H0Z"/>
+<path d="M152 95q10-2 16 6 6-10 16-10m7-21q7-1 12 5 5-7 12-7m-13 43q6-2 10 4 4-7 11-7" fill="none" stroke="#193e34" stroke-width="3"/>
+</g></svg>
+</section>
+<article id="project"><div><small>Graduation project</small><h2>Coronary artery disease screening</h2></div>
+<div><p>I built a prototype that combines 45 clinical measurements with retinal images in a single screening workflow. It uses a mock prediction service to test the integration. It has no clinical validation.</p>
+<a href="https://github.com/hhbhh7/cad">Browse the source on GitHub ↗</a>
+<details><summary>How a request moves through the system</summary><p>A Vue form sends the measurements and images to a Go API built with Gin. The API stores records in MySQL, saves uploaded files locally and calls a Python service built with FastAPI for a simulated risk score.</p></details></div></article>
+<article id="notes"><div><small>What I’m exploring</small><h2>The first five minutes of an incident</h2></div>
+<div><p>When an alert fires, which runbook should I open? Where in the code should I look first?</p><p>I’m exploring how an AI agent can connect an alert to a specific runbook section and a relevant piece of code, so an engineer can check the evidence directly.</p></div></article>
+</main><footer><a href="https://github.com/hhbhh7">@hhbhh7 ↗</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
